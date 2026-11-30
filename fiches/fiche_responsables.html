@@ -1,0 +1,187 @@
+<title>Plan logistique Winter Series</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work — briefing sheet for the pole leaders, printed and pinned on the day
+   IDEA a team sheet / match programme from the House: black jersey band, gold numbers
+   PICTURE the day as one schedule band 9h–22h with every pole as a numbered jersey card
+   COLOUR fixed House palette: black #0b0b0b, white, gold #d4982b, warm grey
+   TYPE Barlow Condensed 800 (sports lettering) + Barlow
+   LAYOUT black hero band with logo + key facts; then 9 pole cards in a 3/2/1 grid; matériel table; buvette block */
+:root{color-scheme:light;--bg:#fff;--ink:#121212;--muted:#5b5752;--line:#e6e1d8;--black:#0b0b0b;--gold:#d4982b;--goldsoft:#f7ecd6}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.band{padding-block:clamp(26px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--black);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(26px,4vw,52px));border-bottom:8px solid var(--gold)}
+.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center}
+.top img{width:clamp(110px,14vw,170px);height:auto;display:block}
+h1{font:800 clamp(34px,5.4vw,58px)/1.02 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0 0 10px;text-transform:uppercase}
+h1 span{color:var(--gold)}
+.lead{margin:0;color:#d9d4cb;font-size:17px;max-width:60ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:2px;margin-top:clamp(20px,3vw,34px);background:#2a2a2a;border:2px solid #2a2a2a}
+.fact{background:#141414;padding:14px 16px}
+.fact b{display:block;font:800 clamp(26px,3.4vw,38px)/1 "Barlow Condensed",sans-serif;color:var(--gold);white-space:nowrap}
+.fact small{color:#bdb6aa;font-size:14px}
+h2{font:800 clamp(26px,3vw,34px)/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 6px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+h2 em{font-style:normal;color:var(--gold)}
+.sub{margin:0 0 20px;color:var(--muted)}
+.poles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pole{border:1.5px solid var(--line);border-top:6px solid var(--black);padding:16px 18px 18px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.pole header{display:flex;align-items:center;gap:12px}
+.num{flex:none;width:46px;height:52px;background:var(--black);color:var(--gold);display:grid;place-items:center;font:800 28px/1 "Barlow Condensed",sans-serif;clip-path:polygon(18% 0,82% 0,100% 18%,88% 30%,88% 100%,12% 100%,12% 30%,0 18%)}
+.pole h3{margin:0;font:800 22px/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.pole .n{color:var(--muted);font-size:14px;font-weight:600}
+.pole p{margin:0}
+.pole ul{margin:0;padding-left:18px;color:var(--ink)}
+.pole li{margin:2px 0}
+.kit{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}
+.kit b{color:var(--ink)}
+.names{font-size:14px;color:var(--muted)}
+.names i{display:inline-block;min-width:9em;border-bottom:1.5px solid #cfc8bb;height:1.1em;vertical-align:bottom}
+.grey{background:#f6f4f0}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;background:#fff}
+th{background:var(--black);color:#fff;text-align:left;font:700 15px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.02em;padding:9px 10px}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.q{font-weight:700;white-space:nowrap}
+td.tbd{color:#a0602a;font-weight:600}
+.box{background:var(--black);color:#fff;padding:20px 22px;border-left:8px solid var(--gold)}
+.box h3{margin:0 0 6px;font:800 24px/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--gold)}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.big div{background:#1a1a1a;padding:12px}
+.big b{display:block;font:800 30px/1 "Barlow Condensed",sans-serif;color:#fff;white-space:nowrap}
+.big small{color:#bdb6aa;font-size:13px}
+.box ul{margin:10px 0 0;padding-left:18px;color:#e6e0d5}
+.box p{margin:0;color:#d9d4cb}
+.check{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.check li{display:flex;gap:10px;align-items:flex-start}
+.check li::before{content:"";flex:none;width:18px;height:18px;border:2px solid var(--black);margin-top:3px}
+footer{background:var(--black);color:#bdb6aa;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer b{color:var(--gold)}
+@media(max-width:900px){.poles{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.poles{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.top img{width:96px}table{font-size:13px}th,td{padding:7px 6px}.big b{font-size:24px}}
+@media print{.band{padding-block:18px}.pole{break-inside:avoid}.hero{border-bottom-width:6px}}
+</style>
+
+<section class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <img src="logo.png" alt="House of Basketball 95">
+      <div>
+        <h1>Plan logistique <span>Winter Series</span></h1>
+        <p class="lead">Fiche des responsables de pôle : qui fait quoi, avec quel matériel, le 20 décembre à Groslay. Chaque responsable briefe son équipe à l'arrivée.</p>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>20 déc.</b><small>Jour J</small></div>
+      <div class="fact"><b>9h – 22h</b><small>Horaires</small></div>
+      <div class="fact"><b>Groslay</b><small>Lieu</small></div>
+      <div class="fact"><b>16</b><small>Personnes mobilisées</small></div>
+      <div class="fact"><b>120</b><small>Sandwichs à préparer</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Les pôles <em>· 9 postes, 16 personnes</em></h2>
+    <p class="sub">Tournoi, 1V1 et concours de dunk. Inscris les noms à la main sur chaque carte.</p>
+    <div class="poles">
+      <article class="pole"><header><span class="num">1</span><div><h3>Responsables d'équipes</h3><span class="n">2 bénévoles</span></div></header>
+        <ul><li>Accueillir les équipes et les orienter</li><li>Suivre le planning et appeler les matchs</li><li>Remettre les chasubles</li></ul>
+        <div class="kit"><b>Matériel :</b> 16 chasubles, bracelets tournoi 1V1</div><div class="names">Noms : <i></i></div></article>
+      <article class="pole"><header><span class="num">2</span><div><h3>Ballons</h3><span class="n">2 bénévoles</span></div></header>
+        <ul><li>Distribuer les ballons avant chaque match</li><li>Les récupérer et les ranger</li><li>Préparer les ballons du concours de dunk</li></ul>
+        <div class="kit"><b>Matériel :</b> ballons de match</div><div class="names">Noms : <i></i></div></article>
+      <article class="pole"><header><span class="num">3</span><div><h3>Table de marque</h3><span class="n">2 bénévoles</span></div></header>
+        <ul><li>Tenir le score et le chrono</li><li>Remplir les feuilles de match</li><li>Donner les résultats au speaker</li></ul>
+        <div class="kit"><b>Matériel :</b> chrono de rechange, piles</div><div class="names">Noms : <i></i></div></article>
+      <article class="pole"><header><span class="num">4</span><div><h3>Buvette</h3><span class="n">2 bénévoles</span></div></header>
+        <ul><li>Vendre les 100 formules et les 20 sandwichs</li><li>Vendre boissons et snacks</li><li>Garder les boissons au frais</li></ul>
+        <div class="kit"><b>Matériel :</b> frigo, machine à crêpes si dispo</div><div class="names">Noms : <i></i></div></article>
+      <article class="pole"><header><span class="num">5</span><div><h3>Stand Play</h3><span class="n">1 bénévole</span></div></header>
+        <ul><li>Animer le stand Play</li><li>Surveiller le matériel du stand</li></ul>
+        <div class="kit"><b>Matériel :</b> stand Play</div><div class="names">Nom : <i></i></div></article>
+      <article class="pole"><header><span class="num">6</span><div><h3>Jury dunk</h3><span class="n">3 jurés</span></div></header>
+        <ul><li>Noter chaque dunk avec les pancartes</li><li>Désigner le vainqueur du concours</li></ul>
+        <div class="kit"><b>Matériel :</b> 3 jeux de pancartes</div><div class="names">Noms : <i></i></div></article>
+      <article class="pole"><header><span class="num">7</span><div><h3>Speaker</h3><span class="n">1 personne</span></div></header>
+        <ul><li>Annoncer les matchs et les résultats</li><li>Animer le concours de dunk</li><li>Faire la remise des trophées</li></ul>
+        <div class="kit"><b>Matériel :</b> 2 micros, sono, 3 trophées</div><div class="names">Nom : <i></i></div></article>
+      <article class="pole"><header><span class="num">8</span><div><h3>Live</h3><span class="n">2 personnes</span></div></header>
+        <ul><li>Filmer les temps forts</li><li>Diffuser en direct sur les réseaux de la House</li></ul>
+        <div class="kit"><b>Matériel :</b> téléphones ou caméras, batteries</div><div class="names">Noms : <i></i></div></article>
+      <article class="pole"><header><span class="num">9</span><div><h3>DJ</h3><span class="n">1 personne</span></div></header>
+        <ul><li>Musique pendant le tournoi</li><li>Ambiance pendant le concours de dunk</li></ul>
+        <div class="kit"><b>Matériel :</b> sono (partagée avec le speaker)</div><div class="names">Nom : <i></i></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band grey">
+  <div class="wrap two">
+    <div>
+      <h2>Matériel</h2>
+      <p class="sub">À réunir avant 9h. La colonne « Pôle » dit qui en est responsable.</p>
+      <div class="scroll"><table>
+        <thead><tr><th>Matériel</th><th>Qté</th><th>Pôle</th></tr></thead>
+        <tbody>
+          <tr><td>Chaises</td><td class="q">40</td><td>Public, tables, jury</td></tr>
+          <tr><td>Chasubles</td><td class="q">16</td><td>Responsables d'équipes</td></tr>
+          <tr><td>Bracelets tournoi 1V1</td><td class="q tbd">À préciser</td><td>Responsables d'équipes</td></tr>
+          <tr><td>Pancartes concours de dunk</td><td class="q">3 jeux</td><td>Jury dunk</td></tr>
+          <tr><td>Micros</td><td class="q">2</td><td>Speaker</td></tr>
+          <tr><td>Sono</td><td class="q">1</td><td>Speaker, DJ</td></tr>
+          <tr><td>Trophées</td><td class="q">3</td><td>Speaker (remise)</td></tr>
+          <tr><td>Frigo</td><td class="q">1</td><td>Buvette</td></tr>
+          <tr><td>Chrono de rechange</td><td class="q">1</td><td>Table de marque</td></tr>
+          <tr><td>Piles</td><td class="q tbd">À préciser</td><td>Table de marque, speaker</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="box">
+      <h3>Buvette : les courses</h3>
+      <p>120 sandwichs : 100 formules et 20 en vente libre. Marge de 10 % comprise.</p>
+      <div class="big">
+        <div><b>66</b><small>baguettes</small></div>
+        <div><b>5,3 kg</b><small>karcher</small></div>
+        <div><b>4 kg</b><small>fromage</small></div>
+      </div>
+      <ul>
+        <li>4 packs de Kinder Bueno</li>
+        <li>Bonbons (quantité à préciser)</li>
+        <li>Canettes de soda : toutes les variétés, 3 packs minimum de chaque</li>
+        <li>Machine à crêpes si le club en a une</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>Avant le jour J</h2>
+      <ul class="check">
+        <li>Mettre un nom sur chaque poste</li>
+        <li>Confirmer avec le club qui fournit chaque matériel</li>
+        <li>Fixer les quantités de bracelets, piles et bonbons</li>
+        <li>Vérifier le frigo et la machine à crêpes sur place</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Le jour J</h2>
+      <ul class="check">
+        <li>Arrivée de l'équipe avant 9h pour l'installation</li>
+        <li>Brief de chaque pôle par son responsable</li>
+        <li>Test sono et micros avant l'ouverture</li>
+        <li>Rangement après la fermeture à 22h</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="band"><div class="wrap"><span><b>House of Basketball 95</b> · Winter Series</span><span>20 décembre · Groslay · 9h – 22h</span></div></footer>
