@@ -44,6 +44,17 @@ td.a{font-weight:700;white-space:nowrap}
 .snacks li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
 .snacks li:last-child{border-bottom:0}
 .snacks li span:last-child{font-weight:700;text-align:right}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps .t{font:800 22px/1.1 "Barlow Condensed",sans-serif;color:var(--gold);white-space:nowrap}
+.steps b{font:800 20px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.steps p{margin:4px 0 0;color:var(--muted)}
+.steps .key{background:var(--black);color:#fff;padding:14px 14px;border-left:6px solid var(--gold);border-bottom:0}
+.steps .key p{color:#d9d4cb}
+.ops{background:var(--black);color:#fff;padding:20px 22px;border-top:6px solid var(--gold)}
+.ops h3{margin:0 0 8px;font:800 24px/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--gold)}
+.ops p{margin:0 0 12px;color:#e6e0d5}
+.ops b{color:#fff}
 .ask{background:#f6f4f0}
 .ask ul{margin:0;padding-left:20px;display:grid;gap:6px}
 footer{background:var(--black);color:#bdb6aa;font-size:14px}
@@ -60,7 +71,7 @@ footer b{color:var(--gold)}
       <img src="logo.png" alt="House of Basketball 95">
       <div>
         <h1>Winter Series <span>· Club de Groslay</span></h1>
-        <p class="lead">La House of Basketball 95 vous remercie pour l'accueil. Voici l'essentiel de la journée et les besoins traiteur de la buvette.</p>
+        <p class="lead">La House of Basketball 95 vous remercie pour l'accueil. Le plan opérationnel de la journée est géré par la House de A à Z ; voici l'essentiel à savoir et les besoins traiteur de la buvette.</p>
       </div>
     </div>
     <div class="info">
@@ -69,6 +80,27 @@ footer b{color:var(--gold)}
       <div><b>Groslay</b><small>Lieu</small></div>
       <div><b>Tournoi · 1V1 · Dunk</b><small>Programme</small></div>
       <div><b>16</b><small>Personnes House sur place</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>Déroulé de la journée</h2>
+      <p class="sub">Les horaires de chaque temps fort seront précisés par la House.</p>
+      <ol class="steps">
+        <li><span class="t">9h</span><div><b>Ouverture et installation</b><p>Arrivée des équipes House, mise en place de la salle, de la buvette et de la sono.</p></div></li>
+        <li><span class="t">Matin</span><div><b>Accueil des équipes et début du tournoi</b><p>Remise des chasubles, lancement des matchs.</p></div></li>
+        <li class="key"><span class="t">Journée</span><div><b>Concours 1V1 et inauguration du nouveau gymnase</b><p>Pendant le concours 1V1, M. le maire de Groslay inaugure le nouveau gymnase.</p></div></li>
+        <li><span class="t">Soirée</span><div><b>Concours de dunk, finales et remise des trophées</b><p>Concours de dunk avec jury, finales du tournoi, remise des 3 trophées.</p></div></li>
+        <li><span class="t">22h</span><div><b>Fin de l'événement et rangement</b><p>Rangement de la salle par les équipes House.</p></div></li>
+      </ol>
+    </div>
+    <div class="ops">
+      <h3>Organisation</h3>
+      <p><b>Le plan opérationnel est géré par la House de A à Z</b> : planning, encadrement des équipes, table de marque, animation, jury, live et DJ.</p>
+      <p><b>Buvette :</b> il faut au minimum 2 à 3 personnes pour la tenir pendant toute la journée.</p>
     </div>
   </div>
 </section>
